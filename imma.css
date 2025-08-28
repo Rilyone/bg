@@ -1,0 +1,21 @@
+#main{
+    background-image: url('./.file:///C:/Users/USER/Pictures/Screenshot_20240728-082425.png');
+	background-position: top;
+	background-repeat: no repeat
+	background-size: cover;
+	height:auto;
+	border-width: 5px;
+	border-style: groove;
+	border-color: black;
+	border-radius: 10px; 
+	border-inline: 5px
+}
+body{
+ background: linear-gradient(to left, blue, whitesmoke);
+ }
+ h1{
+ color: white;
+ border-block-end-style: groove
+ }
+ h1{
+	 text-align: centre;
